@@ -1,0 +1,17 @@
+{
+  "name": "avtomat.lab6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": ["supertest", "api", "mocha", "chai", "gorest"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "chai": "^6.2.1",
+    "mocha": "^11.7.5",
+    "supertest": "^7.1.4"
+  }
+}
